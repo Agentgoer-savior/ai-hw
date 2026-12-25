@@ -14,6 +14,6 @@ client = OpenAI(
 
 resp = client.chat.completions.create(
     model="deepseek-chat",
-    messages=[{"role": "user", "content": "用一句话介绍周慧敏"}]
+    messages=[{"role": "user", "content": "用一句话介绍临沂一中北校区李厚林和姜星宇"}]
 )
 print(resp.choices[0].message.content)
